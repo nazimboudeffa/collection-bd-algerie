@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Collection de BD Algériennes</title>
+	<style>
+		:root {
+			--bg: #f5f1ea;
+			--surface: #fffaf3;
+			--ink: #2a231b;
+			--muted: #6c5d4d;
+			--accent: #d86c2e;
+			--ring: #e2c9a7;
+			--shadow: 0 10px 30px rgba(53, 35, 17, 0.14);
+			--radius: 16px;
+			--max-width: 1200px;
+		}
+
+		* {
+			box-sizing: border-box;
+		}
+
+		body {
+			margin: 0;
+			font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+			color: var(--ink);
+			background:
+				radial-gradient(circle at 8% 10%, rgba(216, 108, 46, 0.18) 0 12%, transparent 12%),
+				radial-gradient(circle at 92% 88%, rgba(160, 124, 74, 0.18) 0 10%, transparent 10%),
+				linear-gradient(165deg, #f6f0e4 0%, #efe3d1 45%, #f8f4ee 100%);
+			min-height: 100vh;
+			line-height: 1.5;
+		}
+
+		.container {
+			width: min(100% - 2rem, var(--max-width));
+			margin-inline: auto;
+			padding: 2.5rem 0 3rem;
+		}
+
+		.hero {
+			text-align: center;
+			margin-bottom: 2rem;
+		}
+
+		h1 {
+			margin: 0;
+			font-size: clamp(1.8rem, 2.8vw + 1rem, 3.2rem);
+			letter-spacing: 0.04em;
+			text-transform: uppercase;
+		}
+
+		.subtitle {
+			margin: 0.6rem auto 0;
+			max-width: 70ch;
+			color: var(--muted);
+			font-size: clamp(0.95rem, 0.35vw + 0.9rem, 1.1rem);
+		}
+
+		.gallery {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+			gap: 1rem;
+			align-items: stretch;
+		}
+
+		.item {
+			margin: 0;
+			background: var(--surface);
+			border: 1px solid var(--ring);
+			border-radius: var(--radius);
+			overflow: hidden;
+			box-shadow: var(--shadow);
+			transition: transform 0.2s ease, box-shadow 0.2s ease;
+			display: flex;
+			flex-direction: column;
+			min-height: 100%;
+		}
+
+		.item:hover {
+			transform: translateY(-4px);
+			box-shadow: 0 14px 36px rgba(53, 35, 17, 0.2);
+		}
+
+		.item img {
+			width: 100%;
+			aspect-ratio: 3 / 4;
+			object-fit: cover;
+			display: block;
+			background: #efe5d7;
+		}
+
+		.caption {
+			padding: 0.75rem 0.8rem 0.9rem;
+			font-size: 0.92rem;
+			color: var(--muted);
+			text-align: center;
+			word-break: break-word;
+			border-top: 1px solid var(--ring);
+			background: linear-gradient(180deg, rgba(255, 255, 255, 0.5), transparent);
+		}
+
+		footer {
+			margin-top: 2rem;
+			text-align: center;
+			color: var(--muted);
+			font-size: 0.85rem;
+		}
+
+		@media (max-width: 540px) {
+			.container {
+				padding-top: 1.5rem;
+			}
+
+			.gallery {
+				gap: 0.8rem;
+			}
+
+			.caption {
+				font-size: 0.86rem;
+			}
+		}
+	</style>
+</head>
+<body>
+	<main class="container">
+		<header class="hero">
+			<h1>Collection de BD Algériennes</h1>
+			<p class="subtitle">
+				Collection à avoir absolument chez soi.
+			</p>
+		</header>
+
+		<section class="gallery" aria-label="Galerie des couvertures">
+			<figure class="item">
+				<img src="images/bouzpresid_cover.png" alt="Couverture bouzpresid cover">
+				<figcaption class="caption">bouzpresid_cover.png</figcaption>
+			</figure>
+
+			<figure class="item">
+				<img src="images/couverture_ainterdi_v.png" alt="Couverture ainterdi v">
+				<figcaption class="caption">couverture_ainterdi_v.png</figcaption>
+			</figure>
+
+			<figure class="item">
+				<img src="images/couverture_iletaitunefoisrien.png" alt="Couverture iletaitunefoisrien">
+				<figcaption class="caption">couverture_iletaitunefoisrien.png</figcaption>
+			</figure>
+
+			<figure class="item">
+				<img src="images/couverture_lemonde_v.png" alt="Couverture lemonde v">
+				<figcaption class="caption">couverture_lemonde_v.png</figcaption>
+			</figure>
+
+			<figure class="item">
+				<img src="images/cover_dz2.png" alt="Couverture dz2">
+				<figcaption class="caption">cover_dz2.png</figcaption>
+			</figure>
+
+			<figure class="item">
+				<img src="images/cover_loubia.png" alt="Couverture loubia">
+				<figcaption class="caption">cover_loubia.png</figcaption>
+			</figure>
+
+			<figure class="item">
+				<img src="images/cover_moustache_v.png" alt="Couverture moustache v">
+				<figcaption class="caption">cover_moustache_v.png</figcaption>
+			</figure>
+
+			<figure class="item">
+				<img src="images/lalgeriecommesi.png" alt="Couverture lalgeriecommesi">
+				<figcaption class="caption">lalgeriecommesi.png</figcaption>
+			</figure>
+
+			<figure class="item">
+				<img src="images/tvb_pub.png" alt="Couverture tvb pub">
+				<figcaption class="caption">tvb_pub.png</figcaption>
+			</figure>
+
+			<figure class="item">
+				<img src="images/walou_v.png" alt="Couverture walou v">
+				<figcaption class="caption">walou_v.png</figcaption>
+			</figure>
+
+			<figure class="item">
+				<img src="images/wonderful.png" alt="Couverture wonderful">
+				<figcaption class="caption">wonderful.png</figcaption>
+			</figure>
+
+            <figure class="item">
+				<img src="images/s-l1200.jpg" alt="Couverture s-l1200">
+				<figcaption class="caption">s-l1200.jpg</figcaption>
+			</figure>
+
+			<figure class="item">
+				<img src="images/30625962681.jpg" alt="Couverture 30625962681">
+				<figcaption class="caption">30625962681.jpg</figcaption>
+			</figure>
+
+			<figure class="item">
+				<img src="images/Couv_120184.jpg" alt="Couverture Couv 120184">
+				<figcaption class="caption">Couv_120184.jpg</figcaption>
+			</figure>
+
+			<figure class="item">
+				<img src="images/Couv_229130.jpg" alt="Couverture Couv 229130">
+				<figcaption class="caption">Couv_229130.jpg</figcaption>
+			</figure>
+
+			<figure class="item">
+				<img src="images/cover-157604-w350.jpg" alt="Couverture cover 157604 w350">
+				<figcaption class="caption">cover-157604-w350.jpg</figcaption>
+			</figure>
+		</section>
+
+		<footer>
+			Tous les droits sont respectés.
+		</footer>
+	</main>
+</body>
+</html>
